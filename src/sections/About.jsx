@@ -10,7 +10,6 @@ const About = () => {
     <section className="c-space section-spacing" id="about">
       <h2 className="text-heading">About Me</h2>
       <div className="grid grid-cols-1 gap-3 mt-8 md:grid-cols-6 md:auto-rows-[20rem]">
-        
         {/* Grid 1 - About Me */}
         <div className="relative flex items-end overflow-hidden grid-default-color grid-1">
           <img
@@ -19,13 +18,16 @@ const About = () => {
             className="absolute scale-[1.75] -right-[5rem] -top-[1rem] md:scale-[3] md:left-50 md:inset-y-10 lg:scale-[2.5]"
           />
           <div className="z-10">
-            <p className="headtext">Hi, I'm Mostafa Hatem</p>
+            <p className="headtext">Hi, I'm Mahmoud Hatem</p>
             <p className="subtext">
-              Over the last four years, I have developed strong full-stack skills, building modern and dynamic web applications.
-              I specialize in scalable solutions using PHP, Laravel, and Node.js.
-              I have hands-on experience developing e-commerce platforms with clean architecture and optimized databases.
-              I focus on building efficient RESTful APIs and solving problems with high-quality, maintainable code.
-              I'm committed to continuous learning and delivering reliable, high-performance web solutions.
+              Over the last four years, I have developed strong full-stack
+              skills, building modern and dynamic web applications. I specialize
+              in scalable solutions using PHP, Laravel, and Node.js. I have
+              hands-on experience developing e-commerce platforms with clean
+              architecture and optimized databases. I focus on building
+              efficient RESTful APIs and solving problems with high-quality,
+              maintainable code. I'm committed to continuous learning and
+              delivering reliable, high-performance web solutions.
             </p>
           </div>
           <div className="absolute inset-x-0 pointer-events-none -bottom-4 h-1/2 sm:h-1/3 bg-gradient-to-t from-indigo" />
@@ -35,8 +37,12 @@ const About = () => {
         <div className="relative overflow-hidden grid-default-color grid-6">
           <div className="z-10 flex flex-col justify-center h-full">
             <div className="inline-flex items-center gap-2 px-3 py-1.5 mb-4 rounded-full bg-aqua/20 w-fit">
-              <svg className="w-4 h-4 text-aqua" fill="currentColor" viewBox="0 0 20 20">
-                <path d="M10.394 2.08a1 1 0 00-.788 0l-7 3a1 1 0 000 1.84L5.25 8.051a.999.999 0 01.356-.257l4-1.714a1 1 0 11.788 1.838L7.667 9.088l1.94.831a1 1 0 00.787 0l7-3a1 1 0 000-1.838l-7-3zM3.31 9.397L5 10.12v4.102a8.969 8.969 0 00-1.05-.174 1 1 0 01-.89-.89 11.115 11.115 0 01.25-3.762zM9.3 16.573A9.026 9.026 0 007 14.935v-3.957l1.818.78a3 3 0 002.364 0l5.508-2.361a11.026 11.026 0 01.25 3.762 1 1 0 01-.89.89 8.968 8.968 0 00-5.35 2.524 1 1 0 01-1.4 0zM6 18a1 1 0 001-1v-2.065a8.935 8.935 0 00-2-.712V17a1 1 0 001 1z"/>
+              <svg
+                className="w-4 h-4 text-aqua"
+                fill="currentColor"
+                viewBox="0 0 20 20"
+              >
+                <path d="M10.394 2.08a1 1 0 00-.788 0l-7 3a1 1 0 000 1.84L5.25 8.051a.999.999 0 01.356-.257l4-1.714a1 1 0 11.788 1.838L7.667 9.088l1.94.831a1 1 0 00.787 0l7-3a1 1 0 000-1.838l-7-3zM3.31 9.397L5 10.12v4.102a8.969 8.969 0 00-1.05-.174 1 1 0 01-.89-.89 11.115 11.115 0 01.25-3.762zM9.3 16.573A9.026 9.026 0 007 14.935v-3.957l1.818.78a3 3 0 002.364 0l5.508-2.361a11.026 11.026 0 01.25 3.762 1 1 0 01-.89.89 8.968 8.968 0 00-5.35 2.524 1 1 0 01-1.4 0zM6 18a1 1 0 001-1v-2.065a8.935 8.935 0 00-2-.712V17a1 1 0 001 1z" />
               </svg>
               <span className="text-xs font-medium text-aqua">Education</span>
             </div>
@@ -144,7 +150,6 @@ const About = () => {
             <Frameworks />
           </div>
         </div>
-
       </div>
     </section>
   );
